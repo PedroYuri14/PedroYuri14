@@ -2,14 +2,10 @@
   "schema": 1,
   "source": "GitHub GraphQL contributionCalendar",
   "username": "PedroYuri14",
-  "from": "2025-12-14",
-  "to": "2026-12-13",
+  "from": "2025-12-15",
+  "to": "2026-12-14",
   "total": 4,
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
     {
       "date": "2025-12-15",
       "count": 0
@@ -1464,6 +1460,10 @@
     },
     {
       "date": "2026-12-13",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
       "count": 0
     }
   ]
